@@ -1,6 +1,8 @@
 # krakend-config2dot
 
-Translate your KrakenD config file into a dot graph
+Translate your KrakenD config file into a dot graph.
+
+This standalone tool is open source and works with any KrakenD configuration. [KrakenD Enterprise](https://www.krakend.io/docs/enterprise/developer/config2dot/) also ships the same generator built into the binary as `krakend generate config2dot`; KrakenD Community Edition doesn't include that command, so CE users install this tool instead.
 
 ## Installation
 
